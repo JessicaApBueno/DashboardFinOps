@@ -1,6 +1,7 @@
 # 📊 Dashboard FinOps — Análise de Custos e Otimização (FOCUS v1.0)
 
 Projeto de Engenharia de Dados e FinOps focado na ingestão, padronização e visualização de dados de faturamento em nuvem utilizando o padrão aberto **FOCUS (FinOps Open Cost and Usage Specification)**, desenvolvido pela FinOps Foundation.
+<img width="1385" height="1023" alt="image" src="https://github.com/user-attachments/assets/7165bd85-1183-4124-8bef-8410ef9555a3" />
 
 ---
 
