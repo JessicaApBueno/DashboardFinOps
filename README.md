@@ -163,10 +163,12 @@ Distribui o `custo_efetivo` por unidade de negócio (`SubAccountName`), viabiliz
 
 ### 3. Evolução Diária: Custo Efetivo vs. Custo Faturado (Série Temporal)
 Acompanha a tendência diária dos gastos ao longo de setembro, sobrepondo o `custo_efetivo` (custo amortizado pelo uso diário) e o `custo_faturado` (impacto direto na fatura). Facilita a detecção de anomalias, picos de consumo e aplicação de créditos em lote.
+
 <img width="597" height="307" alt="image" src="https://github.com/user-attachments/assets/8716047f-a652-46fe-90ed-9c8ec95d208c" />
 
 ### 4. Ranking de Serviços e Eficiência de Descontos (Tabela com Mapa de Calor)
 Ordena os **51 serviços** ativos pelo maior `custo_efetivo`, cruzando categoria técnica (`ServiceCategory`), custo efetivo, taxa percentual de economia (`ESR`) e economia absoluta. Direciona ações de *rightsizing* e negociação nos principais ofensores, liderados por **Amazon Elastic Compute Cloud (EC2)** (**217** de custo efetivo, **323,56** de economia e **59,86%** de ESR), **Datadog** (**40,32**) e **Amazon CloudWatch** (**23**).
+
 <img width="1131" height="336" alt="image" src="https://github.com/user-attachments/assets/be48a892-f7cd-4b49-be63-a2e3144b36aa" />
 
 ---
