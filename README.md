@@ -4,6 +4,7 @@ Este projeto apresenta uma solução analítica de **FinOps** construída de pon
 
 <img width="1377" height="1027" alt="image" src="https://github.com/user-attachments/assets/fb2d46ad-a9aa-4f78-aa4a-ad9ad4ff0035" />
 
+Link: https://datastudio.google.com/reporting/63098004-45f6-4a3c-ad46-83468903567f
 ---
 
 ## 🏗️ Arquitetura e Engenharia de Dados
